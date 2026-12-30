@@ -116,6 +116,10 @@ Events:Subscribe('Level:Loaded', function(levelName, gameMode)
 	end
 end)
 
+Events:Subscribe('Level:Destroy', function()
+	bloodEffect = nil
+end)
+
 function UpdateDismemberment()
 	local updateBloodSquirts = bloodSquirtUpdateCount > bloodSquirtSpawnInterval
 	if updateBloodSquirts then
